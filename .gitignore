@@ -22,3 +22,27 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+# Configuración privada y artefactos locales
+.env
+.env.*
+!.env.example
+!.env.sample
+envcopy
+.envrc
+*.key
+*.pem
+*.p12
+*.pfx
+credentials.json
+token.json
+.secrets/
+*.db
+*.sqlite*
+*.bak
+*.har
+*.sql.gz
+backups/
+node_modules/
+__pycache__/
+*.pyc
+.venv/
